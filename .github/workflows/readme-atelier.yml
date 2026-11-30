@@ -17,4 +17,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # pinned to a commit of the fork that holds the Latveria theme
-      - uses: D00M1909/readme-atelier@8e9fe99c3a137c3eedb936cad925ed94461e5fe7
+      - uses: D00M1909/readme-atelier@6be98b01d9d8854ced5b905b5bfc5f269cd5d8b8
