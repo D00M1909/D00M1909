@@ -1,0 +1,35 @@
+# Readme Atelier, Latveria theme. Edit this file, commit, and the profile rebuilds itself.
+# Generator: https://github.com/D00M1909/readme-atelier
+
+username: D00M1909
+theme: doom
+name: Advait
+tagline: Documentation is for those who did not build it.
+about:
+  - Runs a university's attendance and timetables
+  - Builds a PS1-style arena shooter for fun
+  - Writes the solver, not the documentation
+stack:
+  - php
+  - typescript
+  - javascript
+  - python
+  - threedotjs
+  - mysql
+  - googleappsscript
+  - git
+socials:
+  github: D00M1909
+repos:
+  - adypu-academic-dashboard
+  - ferrocide
+  - automatic-timetable-generator
+  - entropy-detonator
+sections:
+  - header
+  - socials
+  - stats
+  - activity
+  - repos
+  - stack
+  - footer
