@@ -4,11 +4,12 @@
 username: D00M1909
 theme: doom
 name: Advait
-tagline: Documentation is for those who did not build it.
+tagline: Sovereign of the stack, from database to shader.
 about:
-  - Runs a university's attendance and timetables
-  - Builds a PS1-style arena shooter for fun
-  - Writes the solver, not the documentation
+  - Overseer of every lecture across a university
+  - Architect of a timetable engine
+  - Forger of a PS1-style arena
+  - Warden against ransomware
 stack:
   - php
   - typescript
