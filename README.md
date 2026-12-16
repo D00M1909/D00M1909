@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <img src="./atelier/stats.44efc8e9.svg" width="49%" alt="GitHub stats"/>
-  <img src="./atelier/languages.37ce9992.svg" width="49%" alt="Top languages"/>
+  <img src="./atelier/stats.f7c5b4a0.svg" width="49%" alt="GitHub stats"/>
+  <img src="./atelier/languages.592fa3df.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.a819dc76.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.53c8b884.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/D00M1909/adypu-academic-dashboard"><img src="./atelier/repo-1.4b0004b7.svg" width="49%" alt="adypu-academic-dashboard"/></a>
@@ -23,6 +23,6 @@
 
 <p align="center"><img src="./atelier/stack.a3cb6f84.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><img src="./atelier/footer.98f66c4b.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.04072065.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
